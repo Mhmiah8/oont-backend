@@ -1,5 +1,7 @@
 # OoNt Grocery API
 
+[![CI](https://github.com/Mhmiah8/oont-backend/actions/workflows/ci.yml/badge.svg)](https://github.com/Mhmiah8/oont-backend/actions/workflows/ci.yml)
+
 Production-style NestJS + PostgreSQL backend for grocery products, persistent carts, and concurrency-safe order processing.
 
 ## Tech Stack
